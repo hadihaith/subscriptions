@@ -3,6 +3,7 @@ import { AlertTriangle, RefreshCw } from 'lucide-react';
 import {
   createDemoSubscriptions,
   GOOGLE_CLIENT_ID,
+  HOME_SITE_URL,
 } from './config';
 import { DeleteConfirmModal } from './components/DeleteConfirmModal';
 import { Header } from './components/Header';
@@ -575,6 +576,23 @@ export function App() {
           onImportJson={handleImportJson}
         />
       </main>
+
+      <footer className="app-footer">
+        <div className="app-footer-inner">
+          <span>Subscriptions Dashboard · Synced to your own Google Drive</span>
+          <nav className="footer-links" aria-label="Dashboard footer links">
+            <a href="./privacy.html">Privacy Policy</a>
+            <a
+              href="https://github.com/hadihaith/subscriptions"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub
+            </a>
+            <a href={HOME_SITE_URL}>hadihaidar.tech</a>
+          </nav>
+        </div>
+      </footer>
 
       <SubscriptionModal
         open={modalOpen}

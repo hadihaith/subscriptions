@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="robots" content="index, follow" />
+    <meta name="author" content="Hadi Haidar" />
+    <meta name="theme-color" content="#f8fafc" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b1120" media="(prefers-color-scheme: dark)" />
+    <title>Privacy Policy — Subscriptions Dashboard</title>
+    <meta
+      name="description"
+      content="Privacy Policy for Subscriptions Dashboard (subscriptions.hadihaidar.tech). Static frontend app using Google Drive drive.file scope with zero servers and zero browser localStorage."
+    />
+    <link rel="canonical" href="https://subscriptions.hadihaidar.tech/privacy.html" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Subscriptions Dashboard" />
+    <meta property="og:title" content="Privacy Policy — Subscriptions Dashboard" />
+    <meta
+      property="og:description"
+      content="How Subscriptions Dashboard accesses only your own subscriptions-dashboard-data.json file in Google Drive with zero servers, zero tracking, and zero localStorage."
+    />
+    <meta property="og:url" content="https://subscriptions.hadihaidar.tech/privacy.html" />
+    <meta property="og:image" content="https://subscriptions.hadihaidar.tech/og-image.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Privacy Policy — Subscriptions Dashboard" />
+    <meta
+      name="twitter:description"
+      content="Static frontend subscription tracker using Google Drive drive.file scope with zero servers and zero localStorage."
+    />
+    <meta name="twitter:image" content="https://subscriptions.hadihaidar.tech/og-image.png" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "name": "Privacy Policy — Subscriptions Dashboard",
+        "url": "https://subscriptions.hadihaidar.tech/privacy.html",
+        "description": "Privacy Policy for Subscriptions Dashboard at subscriptions.hadihaidar.tech.",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Subscriptions Dashboard",
+          "url": "https://subscriptions.hadihaidar.tech/"
+        }
+      }
+    </script>
+    <style>
+      :root {
+        --bg-light: #f8fafc;
+        --bg-dark: #0b1120;
+        --surface-light: #ffffff;
+        --surface-dark: #111827;
+        --border-light: #e2e8f0;
+        --border-dark: #1f2937;
+        --text-light: #0f172a;
+        --text-dark: #f8fafc;
+        --muted-light: #475569;
+        --muted-dark: #94a3b8;
+        --accent-light: #0f766e;
+        --accent-dark: #14b8a6;
+
+        --bg: var(--bg-light);
+        --surface: var(--surface-light);
+        --border: var(--border-light);
+        --text: var(--text-light);
+        --muted: var(--muted-light);
+        --accent: var(--accent-light);
+
+        color-scheme: light dark;
+      }
+
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: var(--bg-dark);
+          --surface: var(--surface-dark);
+          --border: var(--border-dark);
+          --text: var(--text-dark);
+          --muted: var(--muted-dark);
+          --accent: var(--accent-dark);
+        }
+      }
+
+      @supports (color: light-dark(white, black)) {
+        :root {
+          --bg: light-dark(var(--bg-light), var(--bg-dark));
+          --surface: light-dark(var(--surface-light), var(--surface-dark));
+          --border: light-dark(var(--border-light), var(--border-dark));
+          --text: light-dark(var(--text-light), var(--text-dark));
+          --muted: light-dark(var(--muted-light), var(--muted-dark));
+          --accent: light-dark(var(--accent-light), var(--accent-dark));
+        }
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .wrap {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 2rem 1.25rem 4rem;
+      }
+
+      .topnav {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 2rem;
+        font-size: 0.9rem;
+        font-weight: 600;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 2rem;
+      }
+
+      h1 {
+        margin: 0 0 0.35rem;
+        font-size: 1.75rem;
+        letter-spacing: -0.02em;
+      }
+
+      .updated {
+        margin: 0 0 1.75rem;
+        color: var(--muted);
+        font-size: 0.875rem;
+      }
+
+      h2 {
+        margin: 1.75rem 0 0.5rem;
+        font-size: 1.08rem;
+        letter-spacing: -0.01em;
+      }
+
+      p,
+      li {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      ul {
+        padding-left: 1.2rem;
+        margin: 0.5rem 0;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.86em;
+        color: var(--text);
+      }
+
+      .limited-use {
+        margin-top: 0.75rem;
+        padding: 0.9rem 1rem;
+        border-left: 3px solid var(--accent);
+        background: color-mix(in srgb, var(--accent) 8%, transparent);
+        border-radius: 0 8px 8px 0;
+        color: var(--text);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <nav class="topnav" aria-label="Privacy policy navigation">
+        <a href="./">← Back to Subscriptions</a>
+        <a href="https://hadihaidar.tech">hadihaidar.tech</a>
+      </nav>
+
+      <main class="card">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: January 1, 2027 · subscriptions.hadihaidar.tech</p>
+
+        <h2>1. Overview</h2>
+        <p>
+          Subscriptions Dashboard (<strong>subscriptions.hadihaidar.tech</strong>) is a static,
+          frontend-only web application hosted on GitHub Pages. It has no backend server and no
+          external database. All communication happens directly between your browser and Google's
+          APIs.
+        </p>
+
+        <h2>2. Google Account &amp; Google Drive Data Accessed</h2>
+        <p>
+          When you sign in with Google, the app requests only the non-sensitive
+          <code>https://www.googleapis.com/auth/drive.file</code> scope. Specifically:
+        </p>
+        <ul>
+          <li>
+            <strong>App-created Drive file only:</strong> The app creates, reads, and updates a
+            single JSON file named <code>subscriptions-dashboard-data.json</code> in your Google
+            Drive to save your subscriptions and dashboard preferences. It cannot view, list, read,
+            or modify any other files in your Google Drive.
+          </li>
+          <li>
+            <strong>Basic Drive profile display:</strong> While your session is active, the app
+            queries <code>drive/v3/about?fields=user</code> solely to display your name, email
+            address, and profile photo in the top bar.
+          </li>
+        </ul>
+
+        <h2>3. Zero Browser Storage &amp; Zero Tracking</h2>
+        <p>
+          The app does not store your subscription data or Google OAuth access token in browser
+          <code>localStorage</code>, <code>sessionStorage</code>, IndexedDB, or cookies. Your
+          access token lives strictly in tab memory and is cleared when you sign out or close the
+          tab. We do not use third-party analytics, advertising scripts, or trackers.
+        </p>
+
+        <h2>4. Data Sharing &amp; Google API Limited Use</h2>
+        <p>
+          We never collect, store on external servers, sell, rent, or transfer your Google user
+          data to any third party, advertiser, or AI/ML model.
+        </p>
+        <p class="limited-use">
+          Subscriptions Dashboard's use and transfer of information received from Google APIs to
+          any other app will adhere to the
+          <a
+            href="https://developers.google.com/terms/api-services-user-data-policy"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Google API Services User Data Policy</a
+          >, including the Limited Use requirements.
+        </p>
+
+        <h2>5. Deleting Your Data &amp; Revoking Access</h2>
+        <ul>
+          <li>
+            Delete <code>subscriptions-dashboard-data.json</code> directly from your Google Drive
+            at any time to permanently erase your saved data.
+          </li>
+          <li>
+            Revoke this app's access to your Google account at any time from
+            <a
+              href="https://myaccount.google.com/permissions"
+              target="_blank"
+              rel="noopener noreferrer"
+              >myaccount.google.com/permissions</a
+            >.
+          </li>
+        </ul>
+
+        <h2>6. Contact</h2>
+        <p>
+          Questions about this Privacy Policy? Email
+          <a href="mailto:hadih62005@outlook.com">hadih62005@outlook.com</a>.
+        </p>
+      </main>
+    </div>
+  </body>
+</html>
