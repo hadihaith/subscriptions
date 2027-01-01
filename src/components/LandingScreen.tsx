@@ -42,10 +42,10 @@ export function LandingScreen({
             <a
               href={HOME_SITE_URL}
               className="home-back-link"
-              aria-label="Return to hadihaidar.tech home"
+              aria-label="Visit owner website (hadihaidar.tech)"
             >
               <ArrowLeft size={14} aria-hidden="true" />
-              <span>hadihaith</span>
+              <span>Owner website</span>
             </a>
             <a href="./privacy.html" className="landing-link">
               Privacy

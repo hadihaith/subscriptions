@@ -58,11 +58,11 @@ export function Header({
           <a
             href={HOME_SITE_URL}
             className="btn btn-ghost btn-sm home-nav-link"
-            title="Return to hadihaidar.tech"
-            aria-label="Return to hadihaidar.tech home"
+            title="Owner website (hadihaidar.tech)"
+            aria-label="Visit owner website (hadihaidar.tech)"
           >
             <ArrowLeft size={14} aria-hidden="true" />
-            <span>hadihaith</span>
+            <span>Owner website</span>
           </a>
           <span className="brand-divider" aria-hidden="true" />
           <div className="brand">
