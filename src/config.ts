@@ -4,6 +4,8 @@ export const GOOGLE_CLIENT_ID: string =
   import.meta.env.VITE_GOOGLE_CLIENT_ID ||
   '692614891103-hlu1jvp4nd6gr7bbhc4qm1ndemuc9qte.apps.googleusercontent.com';
 
+export const HOME_SITE_URL = 'https://hadihaidar.tech';
+
 export const GOOGLE_DRIVE_SCOPE = 'https://www.googleapis.com/auth/drive.file';
 export const DRIVE_FILE_NAME = 'subscriptions-dashboard-data.json';
 

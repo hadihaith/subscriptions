@@ -1,4 +1,5 @@
-import { Cloud, Lock, RefreshCw, ShieldCheck, Sparkles } from 'lucide-react';
+import { ArrowLeft, Cloud, Lock, RefreshCw, ShieldCheck, Sparkles } from 'lucide-react';
+import { HOME_SITE_URL } from '../config';
 
 interface LandingScreenProps {
   isSigningIn: boolean;
@@ -16,9 +17,19 @@ export function LandingScreen({
   return (
     <main className="landing-shell">
       <section className="landing-card" aria-labelledby="landing-heading">
-        <div className="landing-badge">
-          <Cloud size={14} aria-hidden="true" />
-          <span>subscriptions.hadihaidar.tech</span>
+        <div className="landing-top-row">
+          <div className="landing-badge">
+            <Cloud size={14} aria-hidden="true" />
+            <span>subscriptions.hadihaidar.tech</span>
+          </div>
+          <a
+            href={HOME_SITE_URL}
+            className="home-back-link"
+            aria-label="Return to hadihaidar.tech home"
+          >
+            <ArrowLeft size={14} aria-hidden="true" />
+            <span>hadihaith</span>
+          </a>
         </div>
 
         <h1 id="landing-heading" className="landing-title">

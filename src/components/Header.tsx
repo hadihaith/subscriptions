@@ -1,4 +1,5 @@
 import {
+  ArrowLeft,
   CheckCircle2,
   Cloud,
   ExternalLink,
@@ -9,7 +10,7 @@ import {
   Sun,
   AlertTriangle,
 } from 'lucide-react';
-import { SUPPORTED_CURRENCIES } from '../config';
+import { HOME_SITE_URL, SUPPORTED_CURRENCIES } from '../config';
 import type { DriveUser, SyncState, ThemePreference } from '../types';
 
 interface HeaderProps {
@@ -53,13 +54,25 @@ export function Header({
   return (
     <header className="topbar">
       <div className="topbar-inner">
-        <div className="brand">
-          <div className="brand-mark" aria-hidden="true">
-            <Cloud size={18} />
-          </div>
-          <div>
-            <h1 className="brand-title">Subscriptions</h1>
-            <div className="brand-domain">subscriptions.hadihaidar.tech</div>
+        <div className="brand-group">
+          <a
+            href={HOME_SITE_URL}
+            className="btn btn-ghost btn-sm home-nav-link"
+            title="Return to hadihaidar.tech"
+            aria-label="Return to hadihaidar.tech home"
+          >
+            <ArrowLeft size={14} aria-hidden="true" />
+            <span>hadihaith</span>
+          </a>
+          <span className="brand-divider" aria-hidden="true" />
+          <div className="brand">
+            <div className="brand-mark" aria-hidden="true">
+              <Cloud size={18} />
+            </div>
+            <div>
+              <h1 className="brand-title">Subscriptions</h1>
+              <div className="brand-domain">subscriptions.hadihaidar.tech</div>
+            </div>
           </div>
         </div>
 
