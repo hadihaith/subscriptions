@@ -366,6 +366,7 @@ export function SubscriptionList({
             {subscriptions.map((sub) => {
               const days = daysUntil(sub.nextBillingDate);
               const countdown = formatCountdown(days);
+              const monthlyEq = toMonthlyAmount(sub.cost, sub.billingCycle);
               const cycleShort = BILLING_CYCLE_LABELS[sub.billingCycle].short;
 
               return (
@@ -379,24 +380,45 @@ export function SubscriptionList({
                       >
                         {getInitials(sub.name)}
                       </div>
-                      <div>
-                        <div className="service-name-row">{sub.name}</div>
-                        <div className="service-meta">{sub.category}</div>
+                      <div className="service-info">
+                        <div className="service-name-row">
+                          <span>{sub.name}</span>
+                          {sub.url && (
+                            <a
+                              href={sub.url}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              title={`Open ${sub.name} billing page`}
+                              aria-label={`Open ${sub.name} billing page`}
+                            >
+                              <ExternalLink size={13} aria-hidden="true" />
+                            </a>
+                          )}
+                        </div>
+                        <div className="service-meta">
+                          {sub.category}
+                          {sub.paymentMethod ? ` · ${sub.paymentMethod}` : ''}
+                        </div>
                       </div>
                     </div>
-                    <div style={{ textAlign: 'right' }}>
+                    <div className="sub-mobile-price">
                       <div className="cost-main mono">
                         {formatMoney(sub.cost, sub.currency)}
                         <span className="service-meta">{cycleShort}</span>
                       </div>
+                      {sub.billingCycle !== 'monthly' && (
+                        <div className="cost-sub mono">
+                          ≈ {formatMoney(monthlyEq, sub.currency)}/mo
+                        </div>
+                      )}
                       <span className={`badge badge-${sub.status}`}>
-                        {sub.status}
+                        {sub.status.charAt(0).toUpperCase() + sub.status.slice(1)}
                       </span>
                     </div>
                   </div>
 
                   <div className="sub-mobile-bottom">
-                    <div>
+                    <div className="sub-mobile-renewal">
                       <div className="service-meta">
                         Next: {formatPlainDate(sub.nextBillingDate)}
                       </div>

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { AlertTriangle, RefreshCw } from 'lucide-react';
+import { AlertTriangle, ArrowUpRight, RefreshCw } from 'lucide-react';
 import {
   createDemoSubscriptions,
   GOOGLE_CLIENT_ID,
@@ -589,7 +589,14 @@ export function App() {
             >
               GitHub
             </a>
-            <a href={HOME_SITE_URL}>hadihaidar.tech</a>
+            <a
+              href={HOME_SITE_URL}
+              className="btn btn-secondary btn-sm footer-owner-btn"
+              aria-label="Visit owner website (hadihaidar.tech)"
+            >
+              <span>Owner website</span>
+              <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
           </nav>
         </div>
       </footer>

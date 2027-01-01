@@ -1,5 +1,5 @@
 import {
-  ArrowLeft,
+  ArrowUpRight,
   BarChart3,
   Cloud,
   Lock,
@@ -39,14 +39,6 @@ export function LandingScreen({
           </div>
 
           <nav className="landing-nav-links" aria-label="Landing navigation">
-            <a
-              href={HOME_SITE_URL}
-              className="home-back-link"
-              aria-label="Visit owner website (hadihaidar.tech)"
-            >
-              <ArrowLeft size={14} aria-hidden="true" />
-              <span>Owner website</span>
-            </a>
             <a href="./privacy.html" className="landing-link">
               Privacy
             </a>
@@ -179,8 +171,15 @@ export function LandingScreen({
             >
               Source Code
             </a>
-            <a href={HOME_SITE_URL}>hadihaidar.tech</a>
             <a href="mailto:hadih62005@outlook.com">Contact</a>
+            <a
+              href={HOME_SITE_URL}
+              className="btn btn-secondary btn-sm footer-owner-btn"
+              aria-label="Visit owner website (hadihaidar.tech)"
+            >
+              <span>Owner website</span>
+              <ArrowUpRight size={14} aria-hidden="true" />
+            </a>
           </nav>
         </div>
       </footer>
